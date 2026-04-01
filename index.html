@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercedes-Benz India – Campus Recruitment Registration (2026 Batch)</title>
+  <meta name="description" content="Campus Recruitment Registration Form for Mercedes-Benz India, 2026 Batch – Training & Placement Cell, Dayalbagh Educational Institute, Agra." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Reset & Base ──────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Roboto', Arial, Helvetica, sans-serif;
+      background: #f0ebf8;
+      color: #202124;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ── Wrapper ───────────────────────────────────────────── */
+    .form-wrapper {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    /* ── Header Card ──────────────────────────────────────── */
+    .header-card {
+      background: #fff;
+      border-radius: 8px;
+      border-top: 10px solid #673ab7;
+      box-shadow: 0 1px 2px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.08);
+      padding: 24px;
+      margin-bottom: 12px;
+      position: relative;
+    }
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .header-logo .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, #0d0d0d, #333);
+      color: #fff;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1px;
+      flex-shrink: 0;
+    }
+    .header-logo .logo-sub {
+      font-size: 11px;
+      color: #5f6368;
+      line-height: 1.3;
+    }
+    .header-card h1 {
+      font-size: 24px;
+      font-weight: 400;
+      color: #202124;
+      margin-bottom: 4px;
+      line-height: 1.35;
+    }
+    .header-card .subtitle {
+      font-size: 14px;
+      color: #5f6368;
+    }
+    .header-card .required-note {
+      font-size: 13px;
+      color: #d93025;
+      margin-top: 16px;
+    }
+    .header-card .required-note span { color: #d93025; }
+
+    /* ── Section Card (each question) ─────────────────────── */
+    .section-card {
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #dadce0;
+      box-shadow: 0 1px 2px rgba(0,0,0,.06);
+      padding: 24px;
+      margin-bottom: 12px;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .section-card:hover {
+      box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    }
+    .section-card.focused {
+      border-left: 6px solid #673ab7;
+      padding-left: 18px;
+    }
+    .section-card label.question {
+      display: block;
+      font-size: 14px;
+      font-weight: 400;
+      color: #202124;
+      margin-bottom: 12px;
+    }
+    .section-card label.question .req {
+      color: #d93025;
+      margin-left: 2px;
+    }
+
+    /* ── Inputs ────────────────────────────────────────────── */
+    .gf-input {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid #dadce0;
+      padding: 8px 0;
+      font-size: 14px;
+      font-family: 'Roboto', sans-serif;
+      color: #202124;
+      outline: none;
+      background: transparent;
+      transition: border-color .2s;
+    }
+    .gf-input:focus { border-bottom: 2px solid #673ab7; }
+    .gf-input::placeholder { color: #80868b; }
+
+    .gf-input.half { max-width: 50%; }
+
+    /* Select / Dropdown */
+    .gf-select {
+      width: 100%;
+      max-width: 280px;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: 'Roboto', sans-serif;
+      color: #202124;
+      background: #fff;
+      outline: none;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24'%3E%3Cpath fill='%235f6368' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+      background-size: 18px;
+    }
+    .gf-select:focus { border-color: #673ab7; }
+
+    /* Radio Group */
+    .radio-group { display: flex; flex-direction: column; gap: 10px; }
+    .radio-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      color: #202124;
+    }
+    .radio-option input[type="radio"] {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid #5f6368;
+      border-radius: 50%;
+      outline: none;
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+      transition: border-color .15s;
+    }
+    .radio-option input[type="radio"]:checked {
+      border-color: #673ab7;
+    }
+    .radio-option input[type="radio"]:checked::after {
+      content: '';
+      position: absolute;
+      top: 3px; left: 3px;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: #673ab7;
+    }
+
+    /* Checkbox */
+    .checkbox-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #5f6368;
+      cursor: pointer;
+    }
+    .checkbox-option input[type="checkbox"] {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #5f6368;
+      border-radius: 2px;
+      cursor: pointer;
+      flex-shrink: 0;
+      margin-top: 1px;
+      position: relative;
+      transition: background .15s, border-color .15s;
+    }
+    .checkbox-option input[type="checkbox"]:checked {
+      background: #673ab7;
+      border-color: #673ab7;
+    }
+    .checkbox-option input[type="checkbox"]:checked::after {
+      content: '';
+      position: absolute;
+      left: 3px; top: 0;
+      width: 6px; height: 10px;
+      border: solid #fff;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    /* File upload area */
+    .file-upload-area {
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      padding: 16px;
+      text-align: center;
+      color: #5f6368;
+      font-size: 13px;
+      cursor: pointer;
+      transition: border-color .2s, background .2s;
+      position: relative;
+    }
+    .file-upload-area:hover {
+      border-color: #673ab7;
+      background: #f8f4ff;
+    }
+    .file-upload-area .upload-icon {
+      font-size: 28px;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .file-upload-area input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+    }
+    .file-name {
+      margin-top: 8px;
+      font-size: 13px;
+      color: #673ab7;
+      display: none;
+    }
+
+    /* ── Notes ─────────────────────────────────────────────── */
+    .notes-card {
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #dadce0;
+      padding: 16px 24px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      color: #5f6368;
+    }
+    .notes-card p { margin-bottom: 4px; }
+    .notes-card .deadline { color: #d93025; font-weight: 500; }
+
+    /* ── Submit ────────────────────────────────────────────── */
+    .submit-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 8px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .submit-btn {
+      background: #673ab7;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      padding: 10px 28px;
+      font-size: 14px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      letter-spacing: .25px;
+      transition: background .2s, box-shadow .2s;
+    }
+    .submit-btn:hover { background: #5e35b1; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+    .clear-link {
+      font-size: 14px;
+      color: #673ab7;
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .clear-link:hover { text-decoration: underline; }
+
+    /* ── Footer ────────────────────────────────────────────── */
+    .form-footer {
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 12px;
+      color: #9aa0a6;
+    }
+    .form-footer p { margin-bottom: 2px; }
+    .form-footer a { color: #673ab7; text-decoration: none; }
+
+    /* ────────────────────────────────────────────────────────
+       PRANK OVERLAY
+    ──────────────────────────────────────────────────────── */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .35s, visibility .35s;
+      padding: 16px;
+    }
+    .overlay.active { opacity: 1; visibility: visible; }
+
+    .prank-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px 32px 32px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      transform: scale(.8) translateY(30px);
+      transition: transform .45s cubic-bezier(.34,1.56,.64,1);
+      box-shadow: 0 20px 60px rgba(0,0,0,.25);
+      position: relative;
+      overflow: hidden;
+    }
+    .overlay.active .prank-card {
+      transform: scale(1) translateY(0);
+    }
+    .prank-card .prank-title {
+      font-size: 32px;
+      font-weight: 700;
+      color: #202124;
+      margin-bottom: 16px;
+    }
+    .prank-card .prank-body {
+      font-size: 16px;
+      color: #5f6368;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .prank-card .prank-body em {
+      display: block;
+      margin-top: 12px;
+      font-size: 14px;
+      color: #80868b;
+    }
+    .prank-card .prank-close-btn {
+      background: #673ab7;
+      color: #fff;
+      border: none;
+      border-radius: 24px;
+      padding: 12px 36px;
+      font-size: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background .2s, transform .15s;
+    }
+    .prank-card .prank-close-btn:hover {
+      background: #5e35b1;
+      transform: scale(1.04);
+    }
+    .prank-card .prank-fine-print {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #bdc1c6;
+    }
+
+    /* ── Confetti Canvas ──────────────────────────────────── */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      pointer-events: none;
+    }
+
+    /* ── Responsive ───────────────────────────────────────── */
+    @media (max-width: 600px) {
+      .form-wrapper { padding: 12px 8px 32px; }
+      .header-card h1 { font-size: 20px; }
+      .section-card { padding: 18px 16px; }
+      .gf-select { max-width: 100%; }
+      .prank-card { padding: 28px 20px 24px; }
+      .prank-card .prank-title { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ─── FORM ─────────────────────────────────────────── -->
+  <div class="form-wrapper">
+
+    <!-- Header -->
+    <div class="header-card">
+      <div class="header-logo">
+        <div class="logo-icon">DEI</div>
+        <div class="logo-sub">Dayalbagh Educational<br/>Institute, Agra</div>
+      </div>
+      <h1>Mercedes-Benz India – Campus Recruitment Registration (2026 Batch)</h1>
+      <p class="subtitle">Training &amp; Placement Cell, Dayalbagh Educational Institute, Agra</p>
+      <p class="required-note"><span>*</span> Indicates required question</p>
+    </div>
+
+    <form id="placement-form" autocomplete="off">
+
+      <!-- Full Name -->
+      <div class="section-card" data-field>
+        <label class="question">Full Name <span class="req">*</span></label>
+        <input class="gf-input" type="text" id="fullName" placeholder="Your answer" required />
+      </div>
+
+      <!-- Roll Number -->
+      <div class="section-card" data-field>
+        <label class="question">Roll Number <span class="req">*</span></label>
+        <input class="gf-input" type="text" id="rollNumber" placeholder="Your answer" required />
+      </div>
+
+      <!-- Branch -->
+      <div class="section-card" data-field>
+        <label class="question">Branch <span class="req">*</span></label>
+        <select class="gf-select" id="branch" required>
+          <option value="" disabled selected>Choose</option>
+          <option value="Electrical">Electrical</option>
+          <option value="Electronics">Electronics</option>
+          <option value="ECE">ECE</option>
+          <option value="Mechanical">Mechanical</option>
+        </select>
+      </div>
+
+      <!-- CGPA -->
+      <div class="section-card" data-field>
+        <label class="question">Current CGPA <span class="req">*</span></label>
+        <input class="gf-input half" type="number" id="cgpa" placeholder="e.g. 8.5" step="0.01" min="0" max="10" required />
+      </div>
+
+      <!-- Backlogs -->
+      <div class="section-card" data-field>
+        <label class="question">Do you have any active backlogs? <span class="req">*</span></label>
+        <div class="radio-group">
+          <label class="radio-option"><input type="radio" name="backlogs" value="Yes" required /> Yes</label>
+          <label class="radio-option"><input type="radio" name="backlogs" value="No" /> No</label>
+        </div>
+      </div>
+
+      <!-- Phone -->
+      <div class="section-card" data-field>
+        <label class="question">Phone Number <span class="req">*</span></label>
+        <input class="gf-input" type="tel" id="phone" placeholder="Your answer" required />
+      </div>
+
+      <!-- Email -->
+      <div class="section-card" data-field>
+        <label class="question">Email ID <span class="req">*</span></label>
+        <input class="gf-input" type="email" id="email" placeholder="Your answer" required />
+      </div>
+
+      <!-- Resume Upload -->
+      <div class="section-card" data-field>
+        <label class="question">Upload Resume (PDF only) <span class="req">*</span></label>
+        <div class="file-upload-area" id="uploadArea">
+          <span class="upload-icon">📎</span>
+          Add file
+          <input type="file" id="resumeFile" accept=".pdf" />
+        </div>
+        <p class="file-name" id="fileName"></p>
+      </div>
+
+      <!-- Willing to Relocate -->
+      <div class="section-card" data-field>
+        <label class="question">Are you willing to relocate? <span class="req">*</span></label>
+        <div class="radio-group">
+          <label class="radio-option"><input type="radio" name="relocate" value="Yes" required /> Yes</label>
+          <label class="radio-option"><input type="radio" name="relocate" value="No" /> No</label>
+        </div>
+      </div>
+
+      <!-- Declaration -->
+      <div class="section-card" data-field>
+        <label class="checkbox-option">
+          <input type="checkbox" id="declaration" required />
+          I confirm that the above information is accurate and I authorize the Training &amp; Placement Cell to share it with the recruiting organization.
+        </label>
+      </div>
+
+      <!-- Notes -->
+      <div class="notes-card">
+        <p class="deadline">⏰ Form closes automatically at 11:59 PM, 3rd April 2026</p>
+        <p>Only shortlisted candidates will be contacted for the next round.</p>
+      </div>
+
+      <!-- Submit -->
+      <div class="submit-row">
+        <button type="submit" class="submit-btn" id="submitBtn">Submit Response</button>
+        <a class="clear-link" id="clearForm">Clear form</a>
+      </div>
+
+    </form>
+
+    <!-- Footer -->
+    <div class="form-footer">
+      <p>Training &amp; Placement Cell &nbsp;|&nbsp; Dayalbagh Educational Institute</p>
+      <p>This is a system-generated placement registration portal</p>
+    </div>
+  </div>
+
+  <!-- ─── PRANK OVERLAY ───────────────────────────────── -->
+  <div class="overlay" id="prankOverlay">
+    <div class="prank-card">
+      <p class="prank-title">🎉 April Fool! 🎉</p>
+      <p class="prank-body">
+        Mercedes-Benz didn't come… but your dreams definitely accelerated for a moment 😄
+        <br/><br/>
+        Got you good.<br/>
+        – Training &amp; Placement Cell <em>(just kidding… or are we?)</em>
+      </p>
+      <button class="prank-close-btn" id="prankCloseBtn">Try Again 😂</button>
+      <p class="prank-fine-print">No data has been saved. Relax, engineer. 🛡️</p>
+    </div>
+  </div>
+
+  <!-- ─── CONFETTI CANVAS ─────────────────────────────── -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <script>
+    /* ── Focus highlight on cards ────────────────────────── */
+    document.querySelectorAll('.section-card').forEach(card => {
+      const inputs = card.querySelectorAll('input, select, textarea');
+      inputs.forEach(inp => {
+        inp.addEventListener('focus', () => card.classList.add('focused'));
+        inp.addEventListener('blur',  () => card.classList.remove('focused'));
+      });
+    });
+
+    /* ── File upload name display ────────────────────────── */
+    const fileInput  = document.getElementById('resumeFile');
+    const fileLabel  = document.getElementById('fileName');
+    fileInput.addEventListener('change', () => {
+      if (fileInput.files.length) {
+        fileLabel.textContent = '📄 ' + fileInput.files[0].name;
+        fileLabel.style.display = 'block';
+      }
+    });
+
+    /* ── Clear form ──────────────────────────────────────── */
+    document.getElementById('clearForm').addEventListener('click', e => {
+      e.preventDefault();
+      document.getElementById('placement-form').reset();
+      fileLabel.style.display = 'none';
+    });
+
+    /* ── Submit → Prank ──────────────────────────────────── */
+    const overlay = document.getElementById('prankOverlay');
+
+    document.getElementById('placement-form').addEventListener('submit', e => {
+      e.preventDefault();
+      overlay.classList.add('active');
+      launchConfetti();
+    });
+
+    document.getElementById('prankCloseBtn').addEventListener('click', () => {
+      overlay.classList.remove('active');
+    });
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) overlay.classList.remove('active');
+    });
+
+    /* ─────────────────────────────────────────────────────
+       CONFETTI 🎊
+    ───────────────────────────────────────────────────── */
+    const canvas = document.getElementById('confetti-canvas');
+    const ctx    = canvas.getContext('2d');
+    let pieces   = [];
+    let animId   = null;
+
+    function resize() {
+      canvas.width  = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    const COLORS = ['#673ab7','#e91e63','#ff9800','#4caf50','#2196f3','#ffeb3b','#00bcd4'];
+
+    function randomBetween(a, b) { return a + Math.random() * (b - a); }
+
+    function createPiece() {
+      return {
+        x: randomBetween(0, canvas.width),
+        y: randomBetween(-canvas.height, -10),
+        w: randomBetween(6, 12),
+        h: randomBetween(4, 8),
+        color: COLORS[Math.floor(Math.random() * COLORS.length)],
+        rotation: randomBetween(0, 360),
+        rotSpeed: randomBetween(-6, 6),
+        vy: randomBetween(2, 5),
+        vx: randomBetween(-1.5, 1.5),
+        opacity: 1
+      };
+    }
+
+    function launchConfetti() {
+      pieces = [];
+      for (let i = 0; i < 200; i++) pieces.push(createPiece());
+      if (animId) cancelAnimationFrame(animId);
+      drawConfetti();
+    }
+
+    function drawConfetti() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      let alive = false;
+      pieces.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.04;
+        p.rotation += p.rotSpeed;
+        if (p.y > canvas.height + 40) { p.opacity -= 0.05; }
+        if (p.opacity <= 0) return;
+        alive = true;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate((p.rotation * Math.PI) / 180);
+        ctx.globalAlpha = Math.max(0, p.opacity);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        ctx.restore();
+      });
+      if (alive) {
+        animId = requestAnimationFrame(drawConfetti);
+      } else {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        animId = null;
+      }
+    }
+  </script>
+
+</body>
+</html>
